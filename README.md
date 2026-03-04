@@ -1,6 +1,6 @@
 # ANN_Business_Case_Study
 
-📌** Project Overview**
+📌**Project Overview**
 
 Customer churn prediction is a critical business problem that helps organizations identify customers who are likely to stop using their services. This project builds a Neural Network-based classification model to predict customer churn using historical customer data.
 
